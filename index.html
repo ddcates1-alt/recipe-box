@@ -142,7 +142,7 @@
   <header>
     <div class="eyebrow">Final versions only</div>
     <h1>The Cates Recipe Box</h1>
-    <div class="sub">All weights in grams · scaled live · <span class="mono">v32 — 39 recipes — August 2026</span></div>
+    <div class="sub">All weights in grams · scaled live · <span class="mono">v33 — 41 recipes — August 2026</span></div>
   </header>
 
   <div id="index" class="view active">
@@ -2208,6 +2208,63 @@ const RECIPES = [
       {t:"Cool before slicing", c:"Cool in the pan 15 minutes, then turn out onto a rack and cool at least 30 minutes more before slicing — it firms up significantly as it cools. Weigh the finished loaf and divide by 12 for Cronometer logging.", timer:1800}
     ],
     notes:"<b>Per slice (12 slices):</b> ~143 kcal / ~7.7g protein / ~5.6g fat / ~16g carbs. Original recipe ran ~219 kcal / ~6.7g protein / ~13.3g fat per slice (55% of calories from fat). <b>Squeeze the zucchini — don't skip this.</b> You'll pull out a surprising amount of liquid; skipping this step is the #1 reason zucchini breads turn gummy or dense. <b>What changed and why:</b> olive oil cut from 73g to 30g and full-fat sour cream replaced with nonfat Greek yogurt — biggest fat and calorie savings, yogurt adds protein where sour cream added none. Cheddar switched to reduced-fat and trimmed from 170g to 120g total. Added nutritional yeast (15g) for savory depth, following the standing bread principle — reads as extra cheesiness, not a flavor of its own. Second egg added for protein. <b>Reduced-fat cheddar:</b> Cabot 50% reduced-fat or Sargento both shred and melt well here; full-fat sharp cheddar works too, just add back ~40 kcal and 3g fat per slice. <b>Cronometer:</b> log by gram weight as listed. Barcode-scan the cheddar — reduced-fat brands vary. Weigh the finished loaf and divide by 12 for the true per-slice number."
+  }  ,{
+    id:"high-protein-cottage-cheese-pancakes",
+    cat:"Breads & Wraps",
+    tag:"Breads & Wraps · ~21g protein per serving",
+    title:"High-Protein Blender Pancakes (Cottage Cheese)",
+    subtitle:"Blended smooth, no lumps, whey isolate optional",
+    desc:"Blender pancakes — cottage cheese blends completely smooth and disappears into the batter, eggs and oat flour provide structure, whey isolate optional for an extra protein push. One serving is 2 pancakes; the batch makes about 8.",
+    servings:4, unit:"serving (2 pancakes)", meta:"4 servings · ~199 kcal / ~21g protein",
+    ingredients:[
+      {a:200,u:"g",n:"cottage cheese, low-fat"},
+      {a:4,u:"",n:"large eggs"},
+      {a:60,u:"g",n:"oat flour"},
+      {a:30,u:"g",n:"unflavored whey protein isolate (optional, for extra protein)"},
+      {a:4,u:"g",n:"vanilla extract"},
+      {a:5,u:"g",n:"baking powder"},
+      {a:2,u:"g",n:"ground cinnamon"},
+      {a:1,u:"g",n:"pinch of fine sea salt"}
+    ],
+    steps:[
+      {t:"Blend everything smooth", c:"Combine cottage cheese, eggs, oat flour, whey isolate if using, vanilla, baking powder, cinnamon, and salt in a blender. Blend on high for 45–60 seconds until completely smooth — no visible curds remaining.", timer:60},
+      {t:"Rest the batter", c:"Let the batter rest 5 minutes — this lets the oat flour hydrate slightly and thickens the batter a touch, making it easier to work with on the griddle.", timer:300},
+      {t:"Heat the griddle", c:"Heat a nonstick griddle or pan over medium-low heat. Lightly grease with cooking spray or a small amount of butter."},
+      {t:"Cook the pancakes", c:"Pour ~60ml (1/4 cup) batter per pancake onto the griddle. Cook 2–3 minutes until bubbles form on the surface and the edges look set, then flip and cook another 1–2 minutes until golden.", timer:180},
+      {t:"Repeat and serve", c:"Repeat with remaining batter, re-greasing the griddle as needed. Serve warm with fresh fruit, a drizzle of honey, or a spoonful of Greek yogurt."}
+    ],
+    notes:"<b>Per serving (4 servings, 2 pancakes each, with whey):</b> ~199 kcal / ~21g protein / ~6.4g fat / ~13g carbs. Without whey: ~169 kcal / ~14g protein — still a strong ratio, just skip if you don't have unflavored on hand. <b>Blend until completely smooth.</b> This is the whole trick — cottage cheese curds disappear entirely once blended, leaving no texture behind. <b>Batter will be thinner than standard pancake batter</b> — that's correct, don't add extra flour to thicken it, that dilutes the protein ratio. <b>Cronometer:</b> log cottage cheese and whey by brand barcode — protein content varies meaningfully between brands. Set servings to 4 for the 2-pancake serving size."
+  }  ,{
+    id:"roasted-butternut-squash-cabbage-white-bean",
+    cat:"Sides",
+    tag:"Sides · ~7.4g protein",
+    title:"Roasted Butternut Squash, Cabbage &amp; White Bean Medley",
+    subtitle:"Built on a 2lb bag of pre-cut squash, staggered roast timing",
+    desc:"A hearty roasted vegetable and white bean dish built on a 2lb bag of pre-cut butternut squash. Cabbage and bell pepper roast alongside, beans fold in at the end to warm through and soak up the pan flavors. A fiber-forward side, not a protein anchor — pair with chicken or turkey to round out the meal.",
+    servings:6, unit:"serving", meta:"6 servings · ~215 kcal / ~7.4g protein",
+    ingredients:[
+      {a:907,u:"g",n:"butternut squash, cubed (2lb bag, pre-cut)"},
+      {a:150,u:"g",n:"onion, sliced into wedges"},
+      {a:20,u:"g",n:"extra virgin olive oil (for squash and onion)"},
+      {a:400,u:"g",n:"cabbage, cut into thick wedges"},
+      {a:150,u:"g",n:"red bell pepper, sliced"},
+      {a:10,u:"g",n:"extra virgin olive oil (for cabbage and pepper)"},
+      {a:10,u:"g",n:"garlic, minced"},
+      {a:300,u:"g",n:"white beans (cannellini or great northern), drained and rinsed"},
+      {a:15,u:"g",n:"balsamic vinegar"},
+      {a:5,u:"g",n:"fresh rosemary or thyme, chopped"},
+      {a:4,u:"g",n:"fine sea salt"},
+      {a:2,u:"g",n:"black pepper"}
+    ],
+    steps:[
+      {t:"Preheat the oven", c:"Preheat oven to 425°F. Line two large rimmed sheet pans with parchment for easy cleanup."},
+      {t:"Start the squash and onion", c:"Toss the butternut squash and onion with 20g olive oil, half the salt, and half the pepper on one sheet pan, spreading into a single layer. Roast 20 minutes.", timer:1200},
+      {t:"Prep the cabbage and pepper", c:"While the squash roasts, toss the cabbage and bell pepper with 10g olive oil, garlic, and the remaining salt and pepper on the second sheet pan."},
+      {t:"Roast together", c:"After the squash's first 20 minutes, add the cabbage and pepper pan to the oven alongside it. Roast both pans together another 20–25 minutes, stirring once halfway, until the squash is fork-tender and the cabbage and pepper are charred at the edges.", timer:1350},
+      {t:"Fold in the beans", c:"Pull both pans from the oven. While still hot, toss the squash pan with the white beans, letting the residual heat warm them through — about 2 minutes of tossing is enough.", timer:120},
+      {t:"Combine and finish", c:"Combine everything from both pans in a large serving bowl. Drizzle with balsamic vinegar and scatter fresh rosemary or thyme over the top. Toss gently and serve warm. Weigh the finished dish and divide by 6 for Cronometer logging."}
+    ],
+    notes:"<b>Per serving (6 servings):</b> ~215 kcal / ~7.4g protein / ~5.6g fat / ~35g net carbs. This is a fiber-forward vegetable side, not a protein anchor — pair with chicken, turkey, or another lean protein to round out the meal. Add 100g shredded rotisserie or grilled chicken per serving to turn this into a full main course (~+120 kcal / ~23g protein). <b>Staggered roasting matters here</b> — squash and onion need significantly longer than cabbage and pepper; starting everything at once means one or the other ends up wrong. <b>Beans go in at the very end</b>, off heat or in the last few minutes — they only need to warm through, not roast. <b>Cronometer:</b> log by gram weight as listed. Weigh the finished pan and divide by 6 for accurate per-serving logging."
   }
 ];
 
@@ -2265,7 +2322,7 @@ function showRecipe(id){
     <div id="steps-${id}"></div>
     <div class="notes">${r.notes}</div>
     <div class="copybar"><button class="copy-btn" id="copy-${id}" onclick="copyCronometer('${id}')">Copy for Cronometer</button></div>
-    <footer>Base recipe: ${r.servings} ${r.unit} · The Cates Recipe Box v32</footer>
+    <footer>Base recipe: ${r.servings} ${r.unit} · The Cates Recipe Box v33</footer>
   `;
   renderIngredients(id);
   renderSteps(id);
