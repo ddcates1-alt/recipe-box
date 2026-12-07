@@ -142,7 +142,7 @@
   <header>
     <div class="eyebrow">Final versions only</div>
     <h1>The Cates Recipe Box</h1>
-    <div class="sub">All weights in grams · scaled live · <span class="mono">v33 — 41 recipes — August 2026</span></div>
+    <div class="sub">All weights in grams · scaled live · <span class="mono">v34 — 47 recipes — December 2026</span></div>
   </header>
 
   <div id="index" class="view active">
@@ -2265,6 +2265,202 @@ const RECIPES = [
       {t:"Combine and finish", c:"Combine everything from both pans in a large serving bowl. Drizzle with balsamic vinegar and scatter fresh rosemary or thyme over the top. Toss gently and serve warm. Weigh the finished dish and divide by 6 for Cronometer logging."}
     ],
     notes:"<b>Per serving (6 servings):</b> ~215 kcal / ~7.4g protein / ~5.6g fat / ~35g net carbs. This is a fiber-forward vegetable side, not a protein anchor — pair with chicken, turkey, or another lean protein to round out the meal. Add 100g shredded rotisserie or grilled chicken per serving to turn this into a full main course (~+120 kcal / ~23g protein). <b>Staggered roasting matters here</b> — squash and onion need significantly longer than cabbage and pepper; starting everything at once means one or the other ends up wrong. <b>Beans go in at the very end</b>, off heat or in the last few minutes — they only need to warm through, not roast. <b>Cronometer:</b> log by gram weight as listed. Weigh the finished pan and divide by 6 for accurate per-serving logging."
+  }  ,{
+    id:"tofu-black-bean-casserole",
+    cat:"Vegetarian",
+    tag:"Vegetarian · ~32g protein",
+    title:"High-Protein Tofu & Black Bean Casserole",
+    subtitle:"Crumbled tofu and black beans under a baked yogurt-cheddar custard",
+    desc:"Crumbled tofu and black beans simmered with peppers, tomato and spices, topped with a baked Greek yogurt and egg custard with sharp cheddar. ~363 kcal / ~32g protein per serving at 6 servings. Not yet tested.",
+    servings:6, unit:"serving", meta:"6 servings · ~363 kcal / ~32g protein",
+    ingredients:[
+      {a:600,u:"g",n:"extra-firm tofu, pressed dry and crumbled"},
+      {a:425,u:"g",n:"canned black beans, drained and rinsed"},
+      {a:400,u:"g",n:"crushed tomatoes"},
+      {a:150,u:"g",n:"onion, diced"},
+      {a:200,u:"g",n:"red bell pepper, diced"},
+      {a:15,u:"g",n:"garlic, minced"},
+      {a:15,u:"g",n:"extra virgin olive oil"},
+      {a:20,u:"g",n:"nutritional yeast"},
+      {a:15,u:"g",n:"low-sodium soy sauce"},
+      {a:4,u:"g",n:"ground cumin"},
+      {a:4,u:"g",n:"smoked paprika"},
+      {a:3,u:"g",n:"chili powder"},
+      {a:2,u:"g",n:"fine sea salt"},
+      {a:200,u:"g",n:"plain nonfat Greek yogurt"},
+      {a:150,u:"g",n:"whole eggs (3 large)"},
+      {a:100,u:"g",n:"reduced-fat sharp cheddar, grated"},
+      {a:10,u:"g",n:"fresh cilantro or scallion greens, to finish"}
+    ],
+    steps:[
+      {t:"Press the tofu, preheat", c:"Wrap the tofu in a clean towel and press under a heavy pan for 15 minutes. Heat the oven to 375°F and lightly grease a 9x13 inch baking dish.", timer:900},
+      {t:"Brown the tofu", c:"Heat the olive oil in a large deep skillet over medium-high. Crumble the pressed tofu in by hand and cook 8–10 minutes, stirring only occasionally, until golden and slightly crisp at the edges.", timer:540},
+      {t:"Add vegetables and spices", c:"Push the tofu aside and add the onion and bell pepper. Cook 4–5 minutes until softened, then add the garlic, cumin, smoked paprika and chili powder and cook 1 minute until fragrant.", timer:300},
+      {t:"Simmer the base", c:"Stir in the black beans, crushed tomatoes, nutritional yeast, soy sauce and salt. Simmer 8 minutes, uncovered, until thick and no longer watery. Spread into the baking dish.", timer:480},
+      {t:"Make the custard topping", c:"Whisk the Greek yogurt and eggs until smooth, then stir in half of the cheddar. Pour evenly over the base and scatter the rest of the cheddar on top."},
+      {t:"Bake and rest", c:"Bake 30–35 minutes until the topping is set in the center and golden at the edges. Rest 10 minutes before cutting so it holds together. Finish with cilantro or scallion greens.", timer:2100}
+    ],
+    notes:"<b>Per serving (6 servings):</b> ~363 kcal / ~32g protein / ~15g fat / ~27g carbs / ~8g fiber / ~590mg sodium. At 4 servings that is ~544 kcal / ~47g protein. Calculated from ingredient weights — verify in Cronometer. <b>Not yet tested.</b> <b>Press the tofu</b> 15 minutes or the base turns soupy. <b>Crumble it small</b> — pea-sized pieces brown like ground meat. <b>Sodium:</b> ~590mg per serving is fine against the 1,500mg target; rinse the beans well and taste before adding salt. <b>Leftovers:</b> 4 days in the fridge; reheat in the microwave or air fryer. <b>Cronometer:</b> barcode-scan the beans, tofu and cheddar. Weigh the finished casserole and divide by 6."
+
+  }  ,{
+    id:"spinach-cottage-cheese-rigatoni",
+    cat:"Vegetarian",
+    tag:"Vegetarian · ~30g protein",
+    title:"Spinach & Cottage Cheese Rigatoni",
+    subtitle:"Creamy blended cottage cheese sauce, nutmeg, wilted spinach",
+    desc:"Rigatoni tossed in a creamy sauce of blended cottage cheese, Parmesan and nutmeg, with wilted garlicky spinach. Makes 4 to 6 servings; shown at 5: ~565 kcal / ~30g protein per serving. Original recipe, not adjusted to your macros.",
+    servings:5, unit:"serving", meta:"5 servings (4–6) · ~565 kcal / ~30g protein",
+    ingredients:[
+      {a:454,u:"g",n:"rigatoni or other short tubular pasta, dry"},
+      {a:454,u:"g",n:"whole-milk cottage cheese, small curd, at room temperature"},
+      {a:70,u:"g",n:"Parmesan, finely grated, plus more for serving"},
+      {a:454,u:"g",n:"fresh baby spinach"},
+      {a:28,u:"g",n:"unsalted butter"},
+      {a:60,u:"g",n:"shallot, chopped"},
+      {a:12,u:"g",n:"garlic, minced"},
+      {a:3,u:"g",n:"freshly grated nutmeg"},
+      {a:8,u:"g",n:"kosher salt, Diamond Crystal, for the pasta water, plus more to taste"},
+      {a:1,u:"g",n:"black pepper, freshly ground"}
+    ],
+    steps:[
+      {t:"Cook the pasta", c:"Bring a large pot of water to a boil and salt it. Cook the rigatoni until al dente, following the package time. Scoop out 1 cup of the pasta water before draining, then drain the pasta.", timer:600},
+      {t:"Blend the sauce", c:"While the pasta cooks, blend the cottage cheese and Parmesan with a splash of the pasta water until smooth and creamy. The sauce should be loose and pourable. Stir in the nutmeg and pepper."},
+      {t:"Soften the shallot and garlic", c:"Melt the butter in a large deep skillet or Dutch oven over medium heat. Cook the shallot and garlic 2–3 minutes until soft and fragrant, without browning.", timer:180},
+      {t:"Wilt the spinach", c:"Add the spinach in handfuls and cook, stirring, until wilted, 3–4 minutes. Season lightly with salt.", timer:240},
+      {t:"Toss and serve", c:"Add the drained pasta and the cottage cheese sauce to the skillet. Toss over low heat 1–2 minutes, adding reserved pasta water a splash at a time until the sauce coats the pasta. Taste and add salt if needed. Serve with more Parmesan.", timer:120}
+    ],
+    notes:"<b>Per serving at 5 servings:</b> ~565 kcal / ~30g protein / ~14g fat / ~78g carbs / ~5g fiber / ~625mg sodium. At 4 servings ~700 kcal / ~38g protein; at 6 servings ~470 kcal / ~25g protein. Estimates from typical values, excluding added salt — verify in Cronometer. <b>Carb-heavy as written</b> — this is the original recipe unchanged. For your targets try Brami high-protein pasta and low-fat cottage cheese. <b>Sodium:</b> cottage cheese and Parmesan are salty; salt the pasta water lightly and taste before adding salt. <b>Nutmeg:</b> the original calls for 1½ tsp (~3g), which is a lot — start with half. Room-temperature cottage cheese blends smoother. <b>Cronometer:</b> log the dry pasta weight, weigh the finished dish and divide by the number of servings."
+
+  }  ,{
+    id:"maple-bourbon-chicken",
+    cat:"Chicken Thighs",
+    tag:"Chicken Thighs · ~47g protein",
+    title:"Maple \"Bourbon\" Chicken (No Bourbon)",
+    subtitle:"Sticky soy-maple glaze, Lilet and vermouth stand in for the whiskey",
+    desc:"Sticky soy-glazed chicken thighs with garlic and ginger. Maple syrup replaces the brown sugar and Lilet plus dry vermouth replace the bourbon. ~470 kcal / ~47g protein per serving, but sodium is high (~1,360mg per serving with low-sodium soy). Not yet tested.",
+    servings:4, unit:"serving", meta:"4 servings · ~470 kcal / ~47g protein",
+    ingredients:[
+      {a:907,u:"g",n:"boneless, skinless chicken thighs, trimmed and cut into 1-inch pieces"},
+      {a:16,u:"g",n:"cornstarch (or potato starch)"},
+      {a:27,u:"g",n:"vegetable oil"},
+      {a:130,u:"g",n:"low-sodium soy sauce"},
+      {a:120,u:"g",n:"pure maple syrup (replaces the brown sugar)"},
+      {a:30,u:"g",n:"water (or fresh orange juice)"},
+      {a:15,u:"g",n:"Lilet (replaces half the bourbon)"},
+      {a:15,u:"g",n:"dry vermouth (replaces half the bourbon)"},
+      {a:5,u:"g",n:"toasted sesame oil"},
+      {a:1.2,u:"g",n:"black pepper"},
+      {a:6,u:"g",n:"garlic, minced"},
+      {a:2,u:"g",n:"fresh ginger, grated"},
+      {a:10,u:"g",n:"cider vinegar"}
+    ],
+    steps:[
+      {t:"Coat the chicken", c:"Toss the chicken with the cornstarch until each piece is lightly coated, and set it aside. To velvet ahead of time, add 1 egg white (about 30g), about 15g of the soy sauce from the sauce amount and 5g oil, mix, and refrigerate up to 24 hours."},
+      {t:"Make the sauce", c:"In a bowl, whisk the soy sauce, maple syrup, water, Lilet, vermouth, sesame oil and pepper until the syrup dissolves."},
+      {t:"Sear the chicken", c:"Heat the vegetable oil in a large nonstick skillet over medium-high heat until shimmering. Add the chicken in a single layer, working in two batches if the pan is crowded, and cook, turning, until golden and cooked through, about 8–10 minutes.", timer:540},
+      {t:"Add the garlic and ginger", c:"Push the chicken to the side, add the garlic and ginger to the center of the pan, and cook about 30 seconds until fragrant.", timer:30},
+      {t:"Glaze", c:"Pour in the sauce and bring it to a simmer. Cook, stirring, 3–5 minutes until it reduces to a thick glaze that coats the chicken. Keep it at a gentle simmer — potato starch can turn stringy if boiled hard.", timer:240},
+      {t:"Finish and serve", c:"Off the heat, stir in the cider vinegar. Taste and adjust, then serve over rice or vegetables."}
+    ],
+    notes:"<b>Per serving (4 servings):</b> ~470 kcal / ~47g protein / ~17g fat / ~27g carbs / ~1,360mg sodium. Estimates from typical values with the chicken weighed raw — verify in Cronometer. <b>Sodium is the main flag:</b> even with low-sodium soy it is ~1,360mg per serving (~1,980mg with regular soy). To lower it, cut the soy to about 90g and raise the water to about 70g (~940mg per serving, milder flavor). <b>Swaps:</b> 30g of blended or unpeated Scotch can replace the Lilet and vermouth. About 55g brown sugar plus 60g maple also works. <b>Less sugar:</b> start with about 90g of maple. <b>Orange:</b> use 30g fresh orange juice in place of the water, cut the vinegar to about 5g, and stir in about 6g zest at the end. <b>Not yet tested</b> — taste the sauce before adding the chicken back. <b>Cronometer:</b> log the chicken raw; weigh the finished dish and divide by the number of servings."
+
+  }  ,{
+    id:"red-cabbage-lemon-tahini-salad",
+    cat:"Sides",
+    tag:"Sides · ~5g fiber",
+    title:"Red Cabbage Salad with Lemon Tahini Dressing",
+    subtitle:"Raw red cabbage, apple, dates, parsley — make-ahead",
+    desc:"Thinly sliced red cabbage with shallot, apple, torn Medjool dates and parsley in a creamy lemon tahini dressing. ~170 kcal / ~5g fiber per serving at 6 servings. Original recipe converted to grams.",
+    servings:6, unit:"serving", meta:"6 servings · ~170 kcal / ~5g fiber",
+    ingredients:[
+      {a:60,u:"g",n:"tahini (dressing)"},
+      {a:45,u:"g",n:"lemon juice, about 1 lemon (dressing)"},
+      {a:4,u:"g",n:"garlic, grated (dressing)"},
+      {a:30,u:"g",n:"water, plus more as needed (dressing)"},
+      {a:1,u:"g",n:"fine salt (dressing), to taste"},
+      {a:454,u:"g",n:"red cabbage, core removed, very thinly sliced"},
+      {a:40,u:"g",n:"shallot, halved and thinly sliced"},
+      {a:180,u:"g",n:"red apple such as Honeycrisp, cored and thinly sliced"},
+      {a:100,u:"g",n:"Medjool dates, pitted and torn (about 5)"},
+      {a:25,u:"g",n:"fresh parsley, chopped"},
+      {a:10,u:"g",n:"extra virgin olive oil, for drizzling"},
+      {a:2,u:"g",n:"fine salt (salad), to taste"},
+      {a:1,u:"g",n:"black pepper, freshly ground"}
+    ],
+    steps:[
+      {t:"Make the lemon tahini dressing", c:"Whisk the tahini, lemon juice, garlic and dressing salt in a bowl. Whisk in the water, adding a little more if needed, until smooth and pourable like heavy cream. Taste and adjust the lemon and salt."},
+      {t:"Combine the salad", c:"Place the cabbage, shallot, apple, dates and parsley in a large bowl. If you have salted and rested the cabbage, drain and squeeze it dry first."},
+      {t:"Dress and season", c:"Pour about three-quarters of the dressing over the salad and toss well. Drizzle with olive oil and season with the salad salt and pepper. Add more dressing to taste."},
+      {t:"Rest and serve", c:"Let the salad sit 10–15 minutes if you have time so the cabbage softens slightly. Serve with any extra dressing on the side.", timer:900}
+    ],
+    notes:"<b>Per serving at 6 servings:</b> ~170 kcal / ~4g protein / ~7g fat / ~27g carbs / ~5g fiber / ~230mg sodium. At 4 servings ~250 kcal; at 8 servings ~125 kcal. Estimates from typical values — verify in Cronometer. Tahini and dates carry most of the calories. <b>Tender, not tough:</b> slice the cabbage as thinly as you can. For a softer salad, toss it with about 3g salt and a squeeze of lemon, massage 2 minutes, rest 30 minutes or overnight, then drain and squeeze out the liquid before dressing (skip the salad salt if you do). <b>Make ahead:</b> the dressing keeps up to 3 days — thin it with water. Slice the cabbage and shallot the day before; add apple, dates and parsley and dress just before serving. <b>Cronometer:</b> log dressing and salad together, weigh the finished salad and divide by the number of servings."
+
+  }  ,{
+    id:"apple-cranberry-cashew-tart",
+    cat:"Desserts",
+    tag:"Desserts · ~290 kcal per slice",
+    title:"Apple Cranberry Tart with Cashew Cream",
+    subtitle:"Scratch cashew shortbread crust, baked cashew cream layer",
+    desc:"A scratch cashew-shortbread crust, a thin baked cashew cream layer, and overlapping apple slices studded with fresh cranberries. 9-inch tart, 8 slices, ~290 kcal / ~6g protein each. Not yet tested.",
+    servings:8, unit:"slice", meta:"8 slices · ~290 kcal / ~6g protein",
+    ingredients:[
+      {a:110,u:"g",n:"all-purpose flour (crust)"},
+      {a:40,u:"g",n:"raw cashews, lightly toasted, cooled and ground to a fine flour (crust)"},
+      {a:15,u:"g",n:"sugar (crust)"},
+      {a:1,u:"g",n:"fine salt (crust)"},
+      {a:55,u:"g",n:"cold unsalted butter, cubed (crust)"},
+      {a:18,u:"g",n:"egg yolk (crust, 1 large yolk)"},
+      {a:10,u:"g",n:"ice water (crust), plus more if needed"},
+      {a:80,u:"g",n:"raw cashews, soaked 4 hours or overnight and drained (cream)"},
+      {a:70,u:"g",n:"unsweetened almond milk (cream)"},
+      {a:50,u:"g",n:"egg, 1 large (cream)"},
+      {a:25,u:"g",n:"sugar (cream)"},
+      {a:5,u:"g",n:"vanilla extract (cream)"},
+      {a:450,u:"g",n:"firm apples (Granny Smith or Honeycrisp), peeled and sliced thin"},
+      {a:100,u:"g",n:"fresh cranberries, halved"},
+      {a:35,u:"g",n:"sugar (to toss the fruit)"},
+      {a:15,u:"g",n:"lemon juice"},
+      {a:2,u:"g",n:"ground cinnamon"},
+      {a:10,u:"g",n:"unsalted butter, cut into small dots (to dot the top)"},
+      {a:20,u:"g",n:"apricot jam, warmed (glaze)"}
+    ],
+    steps:[
+      {t:"Make the crust dough", c:"Toast the 40g of cashews at 325°F for 8–10 minutes until pale golden, cool completely, then pulse in a food processor to a fine flour, stopping before it turns pasty. Add the flour, 15g sugar and salt and pulse to combine. Add the cold butter and pulse to coarse crumbs. Add the egg yolk and ice water and pulse just until the dough starts to clump."},
+      {t:"Chill and shape", c:"Press the dough into a disk, wrap and chill 30 minutes (or up to 2 days). Press it evenly into a 9-inch tart pan and up the sides, prick the bottom with a fork, and freeze the shaped crust 15 minutes.", timer:1800},
+      {t:"Blind bake the crust", c:"Heat the oven to 375°F. Line the crust with parchment, fill with pie weights or dried beans, and bake 15 minutes. Remove the weights and bake 5–8 more minutes until pale golden. Watch the edge — a cashew crust browns fast; consider 350°F, and shield the rim with foil for the second bake if it is already dark.", timer:1200},
+      {t:"Make and spread the cashew cream", c:"Blend the soaked cashews, almond milk, egg, 25g sugar and vanilla until completely smooth, about 2 minutes, scraping down the sides. Spread evenly over the warm crust."},
+      {t:"Arrange the apples and cranberries", c:"Toss the apples and cranberries gently with 35g sugar, lemon juice and cinnamon. Arrange the apple slices in overlapping circles over the cream, tucking the cranberries between the slices. Dot with the 10g butter."},
+      {t:"Bake and glaze", c:"Bake at 350–375°F for 40–50 minutes, until the apples are tender at the edges, the cream is set and the crust is golden. Cover the edges with foil if they brown too fast. Cool 20 minutes, then brush with the warm apricot jam.", timer:2520}
+    ],
+    notes:"<b>Per slice (8 slices):</b> ~290 kcal / ~6g protein / ~15g fat / ~36g carbs / ~3g fiber / ~120mg sodium; at 10 slices ~230 kcal. Estimates from typical values — verify in Cronometer. <b>Not yet tested</b>; bake times are best estimates. <b>Toppings:</b> a 30g dollop of crème fraîche adds ~100 kcal; 20g crème fraîche plus 20g nonfat Greek yogurt adds ~80 kcal. <b>Make ahead:</b> soak the cashews the night before; the crust dough keeps 2 days chilled; the baked tart keeps overnight at room temperature or 2 days in the fridge. <b>Crust:</b> keep everything cold and do not overwork the dough. No nutritional yeast in this one (dessert). <b>Cronometer:</b> log the whole tart as one recipe — all three sugar amounts (15, 25, 35g), both butters (55g and 10g), the whole egg and the yolk. Weigh the finished tart and divide by 8."
+
+  }  ,{
+    id:"no-knead-dinner-rolls",
+    cat:"Breads & Wraps",
+    tag:"Breads & Wraps · ~7g protein per roll",
+    title:"Make-Ahead No-Knead Dinner Rolls",
+    subtitle:"Mix in 10 minutes, chill overnight, shape and bake the next day",
+    desc:"Soft, buttery dinner rolls with no kneading. Mix the dough, rest it overnight in the fridge, then shape, rise and bake. ~205 kcal / ~7g protein per roll. Not yet tested.",
+    servings:12, unit:"roll", meta:"12 rolls · ~205 kcal / ~7g protein each",
+    ingredients:[
+      {a:500,u:"g",n:"bread flour"},
+      {a:25,u:"g",n:"sugar"},
+      {a:7,u:"g",n:"fine salt"},
+      {a:5,u:"g",n:"instant yeast"},
+      {a:290,u:"g",n:"milk, warm (about 100°F)"},
+      {a:50,u:"g",n:"egg, 1 large"},
+      {a:30,u:"g",n:"unsalted butter, melted and cooled (in the dough)"},
+      {a:15,u:"g",n:"unsalted butter, melted (to brush on top)"}
+    ],
+    steps:[
+      {t:"Mix the dough", c:"Whisk the flour, sugar, salt and yeast in a large bowl. Add the milk, egg and 30g melted butter and stir with a wet spatula until no dry flour remains. The dough will be sticky and shaggy."},
+      {t:"Rest, fold and chill overnight", c:"Cover and rest 30 minutes at room temperature. With a wet hand, stretch one edge of the dough up and fold it over the middle, turn the bowl and repeat 8–10 times. Cover and refrigerate 12–24 hours (up to 2 days).", timer:1800},
+      {t:"Shape the rolls", c:"Grease a 9x13 inch baking pan. Turn the cold dough onto a lightly floured surface and divide into 12 equal pieces, about 70g each. Shape each into a ball by tucking the edges underneath and rolling against the counter. Arrange in the pan, touching."},
+      {t:"Rise", c:"Cover loosely and let the rolls rise at room temperature until puffy and touching, about 1–1.5 hours. Heat the oven to 375°F during the last 20 minutes.", timer:4800},
+      {t:"Bake and butter", c:"Bake 18–22 minutes until deep golden brown (internal temperature 190–200°F). Brush the hot rolls with the 15g melted butter. Cool a few minutes in the pan and serve warm.", timer:1200}
+    ],
+    notes:"<b>Per roll (12 rolls):</b> ~205 kcal / ~7g protein / ~5g fat / ~34g carbs / ~1g fiber / ~245mg sodium. Estimates from typical values — verify in Cronometer. <b>Not yet tested.</b> <b>The dough</b> should be soft and sticky at first — use wet or lightly oiled hands and a bench scraper and avoid adding extra flour. <b>Timing:</b> make the dough up to 2 days ahead; 12–24 hours in the fridge gives the best flavor. <b>Storage:</b> best the day they are baked; leftovers keep 2 days covered and reheat in foil at 300°F for 8–10 minutes. <b>Cronometer:</b> log both butter amounts (30g and 15g), weigh the finished rolls and divide by 12."
+
   }
 ];
 
@@ -2277,7 +2473,7 @@ function fmt(n){
   return String(Math.round(n));
 }
 
-const CAT_ORDER = ["Ground Turkey","Ground Chicken","Chicken Breast","Pork Tenderloin","Vegetarian","Sides","Sauces & Dressings","Breads & Wraps","Evening Shakes","Desserts"];
+const CAT_ORDER = ["Ground Turkey","Ground Chicken","Chicken Breast","Chicken Thighs","Pork Tenderloin","Vegetarian","Sides","Sauces & Dressings","Breads & Wraps","Evening Shakes","Desserts"];
 
 function buildIndex(){
   const c = document.getElementById("cards");
@@ -2322,7 +2518,7 @@ function showRecipe(id){
     <div id="steps-${id}"></div>
     <div class="notes">${r.notes}</div>
     <div class="copybar"><button class="copy-btn" id="copy-${id}" onclick="copyCronometer('${id}')">Copy for Cronometer</button></div>
-    <footer>Base recipe: ${r.servings} ${r.unit} · The Cates Recipe Box v33</footer>
+    <footer>Base recipe: ${r.servings} ${r.unit} · The Cates Recipe Box v34</footer>
   `;
   renderIngredients(id);
   renderSteps(id);
